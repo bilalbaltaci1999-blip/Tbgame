@@ -1,0 +1,6 @@
+{
+  "name": "Turkish BATTLEGROUNDS",
+  "description": "Raund tabanlı, 3D taktiksel birinci şahıs nişancı (FPS) temel prototipi. Mobil dokunmatik kontroller, çoklu silah, geri tepme, yerel botlar ve eğitim poligonu içerir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
